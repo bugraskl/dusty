@@ -64,6 +64,8 @@ Disk-usage tools like WinDirStat, TreeSize or WizTree show you *what is big*. du
 **Windows:** download **[dusty.exe](https://github.com/bugraskl/dusty/releases/latest/download/dusty.exe)**
 and double-click it. There is no installer, and you don't need Python or admin rights.
 
+Or install it with [winget](https://learn.microsoft.com/windows/package-manager/winget/), which also lets you update it later: `winget install bugraskl.dusty`
+
 - Settings are saved in `dusty-config.json` next to the exe, so you can run it from a USB stick
   or any folder. Delete both files and nothing is left behind.
 - **"Windows protected your PC"?** The exe is not code-signed (certificates cost hundreds of
@@ -247,6 +249,7 @@ orijinali siler.
   yanındaki `dusty-config.json` dosyasına yazılır, yani USB bellekten de çalışır. Windows
   "Bilgisayarınız korundu" derse **Ek bilgi → Yine de çalıştır**'a tıklayın: exe kod imzalı
   değil, ama GitHub Actions tarafından doğrudan kaynak koddan derleniyor.
+- **winget ile:** `winget install bugraskl.dusty` (güncellemek için: `winget upgrade bugraskl.dusty`)
 - **Python ile:** `pip install git+https://github.com/bugraskl/dusty`, ardından `dusty-gui`.
 - **Arayüz dili** sistem dilinden seçilir (Türkçe/İngilizce). İsterseniz *Ayarlar…* içinden
   değiştirebilirsiniz.
